@@ -1,0 +1,19 @@
+linea,fold,metodo,mae,wape
+Datos y Analítica,1,naive,5.75,0.11557788944723618
+Datos y Analítica,1,estadistico,5.1582996777973005,0.1036844156341166
+Datos y Analítica,2,naive,5.75,0.10747663551401869
+Datos y Analítica,2,estadistico,6.987080979373726,0.13059964447427524
+Datos y Analítica,3,naive,6.0,0.11650485436893204
+Datos y Analítica,3,estadistico,7.504387328095344,0.14571625879796785
+Gestión y Liderazgo,1,naive,13.0,0.29545454545454547
+Gestión y Liderazgo,1,estadistico,3.570265694906052,0.08114240215695573
+Gestión y Liderazgo,2,naive,9.5,0.17757009345794392
+Gestión y Liderazgo,2,estadistico,6.211940549613415,0.11611103831053111
+Gestión y Liderazgo,3,naive,7.5,0.13513513513513514
+Gestión y Liderazgo,3,estadistico,6.363386823733416,0.11465561844564713
+Idiomas y Comunicación,1,naive,4.25,0.125
+Idiomas y Comunicación,1,estadistico,4.19060365592585,0.12325304870370146
+Idiomas y Comunicación,2,naive,9.0,0.27692307692307694
+Idiomas y Comunicación,2,estadistico,6.380970389050404,0.19633755043232012
+Idiomas y Comunicación,3,naive,15.25,0.3193717277486911
+Idiomas y Comunicación,3,estadistico,10.09363697166239,0.21138506746936941
